@@ -1,0 +1,58 @@
+[
+    {
+        "title": "Stair Climbing Robot",
+        "year": "2025",
+        "role": "Electrical",
+        "description": "Merancang dan mengintegrasikan sebuah sistem pada robot Stair Wall Climbing, meliputi distribusi daya, pengkabelan, serta integrasi komponen elektronik untuk mendukung pengoperasian robot secara stabil dan andal.",
+        "image": "images/stairclimbing.png",
+        "link": "https://youtu.be/U4kH9JHP1bQ?si=QJD0xpZ10G1Bj7gY"
+    },
+    {
+        "title": "Super Lab Computer Network with 5 Internet of Things Features and Integration",
+        "year": "2026",
+        "role": "Network Engineer",
+        "description": "Merancang topologi jaringan komputer terpusat berbasis Cisco Packet Tracer dengan implementasi lima fitur jaringan dan integrasi Fire Monitoring System berbasis IoT untuk mendukung komunikasi antar-subnet dan monitoring pada lingkungan gedung perkantoran.",
+        "image": "images/superlab.png",
+        "link": "https://youtu.be/6qy7xunpZrc?si=_whzJo5MOMQW6X2f"
+    },
+	{
+        "title": "Raspberry Pico Based Infrared Thermometer",
+        "year": "2026",
+        "role": "Electrical and Programmer",
+        "description": "Merancang dan mengembangkan sebuah termometer inframerah berbasis Raspberry Pico dan Sensor GY-906, dengan fokus pengukuran suhu jarak jauh untuk makanan.",
+        "image": "",
+        "link": ""
+    },
+    {
+        "title": "A Wheeled Robot Prototype for Simulating Assistive Devices for the Disabled Based on Facial Gestures and Raspberry Pi",
+        "year": "2026",
+        "role": "Electrical and Programmer",
+        "description": "designing a Raspberry Pi-based wheeled robot prototype with facial gesture control as a simulation of a mobility aid for people with disabilities.",
+        "image": "images/project4.png",
+        "link": "-"
+    },
+	{
+        "title": "Remote Control Car Via Mobile Phone With Bluetooth",
+        "year": "2024",
+        "role": "Electrical and Programmer",
+        "description": "Mengembangkan mobil kendali jarak jauh berbasis Arduino dengan komunikasi Bluetooth HC-05 yang dikendalikan melalui aplikasi Bluetooth RC Car Arduino pada smartphone.",
+        "image": "images/rc.png",
+        "link": "-"
+    },
+	{
+        "title": "Water Level Arduino-Uno Based LabView",
+        "year": "2025",
+        "role": "Electrical",
+        "description": "Merancang sistem monitoring ketinggian air berbasis Arduino Uno yang terintegrasi dengan LabVIEW untuk menampilkan data level air secara real-time melalui antarmuka grafis (GUI).",
+        "image": "images/project6.png",
+        "link": "-"
+    },
+    {
+        "title": "Arduino-Uno Based Solar Tracker with IoT",
+        "year": "2025",
+        "role": "Electrical",
+        "description": "Merancang sistem solar tracker berbasis Arduino Uno yang mampu mengarahkan posisi panel surya secara otomatis mengikuti arah datangnya sinar matahari untuk mengoptimalkan penyerapan energi. Sistem dilengkapi dengan website berbasis IoT untuk memantau nilai arus dan tegangan panel surya secara real-time.",
+        "image": "images/solar.png",
+        "link": "-"
+    }
+]

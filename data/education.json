@@ -1,0 +1,16 @@
+[
+    {
+        "university": "SMA Negeri 1 Maos",
+        "logo": "images/SMA.png",
+        "major": "Ilmu Pengetahuan Alam (IPA)",
+        "year": "2020 - 2023",
+        "description": "Menempuh pendidikan pada peminatan Ilmu Pengetahuan Alam (IPA). Aktif dalam kegiatan ekstrakurikuler bola basket dan berkontribusi sebagai official tim basket maupun futsal pada berbagai kompetisi antar sekolah. Pengalaman tersebut membentuk kemampuan koordinasi, komunikasi, kerja sama tim, dan tanggung jawab dalam mendukung jalannya pertandingan."
+    },
+    {
+        "university": "Politeknik Negeri Semarang",
+        "logo": "images/polines-logo.png",
+        "major": "Teknik Elektro, D4-Teknologi Rekayasa Elektronika",
+        "year": "2023 - Sekarang",
+        "description": "Mahasiswa D4 Teknik Elektro di Politeknik Negeri Semarang dengan minat pada bidang Sistem Kontrol, Sistem Otomasi, Sistem Tertanam (Embedded Systems), dan Internet of Things (IoT). Memiliki pengalaman dalam pengembangan sistem berbasis mikrokontroler menggunakan Arduino Uno, Arduino Nano, ESP8266, Raspberry Pi Pico, dan Raspberry Pi. Dapat menguasai pemrograman Python, C, dan C++, integrasi sensor, serta implementasi algoritma kontrol PID dan Fuzzy melalui berbagai proyek akademik yang telah dijalankan."
+    }
+]
